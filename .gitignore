@@ -6,3 +6,8 @@ build/
 dist/
 *.spec
 .venv/
+
+# Эти изображения создают tools/make_docs.py и tools/screenshots.py
+/docs/wireframe.png
+/docs/screenshots/01_start.png
+/docs/screenshots/07_min_size.png
